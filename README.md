@@ -2,6 +2,17 @@
 
 Ask Codex how to choose a NanoReplica Studio, check the cost of a clip, or recover an expired download. The plugin includes five guides and a reference for all 18 MCP tools. Anyone can read the guides without a NanoReplica account.
 
+## Import in ChatGPT
+
+If your account offers plugin uploads, you can import a personal copy.
+
+1. Download [NanoReplica-1.0.1.zip](https://github.com/dondsp/nanoreplica-codex/releases/download/v1.0.1/NanoReplica-1.0.1.zip). Keep the ZIP intact.
+2. Open [Plugins](https://chatgpt.com/plugins) and choose **Add → Upload plugin archive**.
+3. Choose the downloaded ZIP and select **Add plugin**. You can skip the custom MCP server option.
+4. Open **NanoReplica** and choose **Connect**. Under **Settings**, check that **Use NanoReplica MCP Help** is on. Choose **Try in chat** to ask a question.
+
+This creates a copy for your account. Share this installation page with others. A personal plugin link can fail to open for another account. Check [Releases](https://github.com/dondsp/nanoreplica-codex/releases) for updates.
+
 ## Install in Codex
 
 Use a recent Codex CLI with plugin support. Add the marketplace and install the help plugin.
