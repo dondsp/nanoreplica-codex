@@ -1,0 +1,4 @@
+interface:
+  display_name: "NanoReplica MCP Help"
+  short_description: "Answer NanoReplica setup, Studio, credit and support questions"
+  default_prompt: "Use $nanoreplica-mcp-help to explain how I can check video costs before approving anything."

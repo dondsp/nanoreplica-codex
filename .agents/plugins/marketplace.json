@@ -1,0 +1,12 @@
+{
+  "name": "nanoreplica-help",
+  "interface": { "displayName": "NanoReplica" },
+  "plugins": [
+    {
+      "name": "nanoreplica",
+      "source": { "source": "local", "path": "./plugins/nanoreplica" },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+      "category": "Productivity"
+    }
+  ]
+}

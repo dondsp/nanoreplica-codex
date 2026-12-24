@@ -1,0 +1,29 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "nanoreplica",
+  "version": "1.0.1",
+  "description": "Get help connecting NanoReplica to Codex, choosing a Studio, estimating credits and reviewing results.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "NanoReplica",
+        "shortDescription": "NanoReplica MCP help",
+        "longDescription": "Ask about NanoReplica setup, Studio selection, all 18 MCP tools, credit limits and download troubleshooting. The help guides work without a NanoReplica login. Live account access requires a separate private beta invitation and authorization.",
+        "category": "Productivity",
+        "capabilities": [
+          "skills"
+        ],
+        "defaultPrompt": [
+          "How do I connect NanoReplica to Codex?",
+          "Which Studio can make my portrait speak?",
+          "How do I check a video quote before approving it?"
+        ],
+        "developerName": "NANOFORGE VENTURES SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ",
+        "websiteURL": "https://mcp.nanoreplica.ai",
+        "supportURL": "https://mcp.nanoreplica.ai/docs/help",
+        "logo": "./assets/nanoreplica.png",
+        "composerIcon": "./assets/nanoreplica.png"
+      }
+    }
+  }
+}
