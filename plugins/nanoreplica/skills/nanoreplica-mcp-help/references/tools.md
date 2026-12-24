@@ -1,6 +1,6 @@
 # The 18 MCP tools
 
-Private beta · [Customer guide](https://mcp.nanoreplica.ai/docs/tools) · 24 December 2026
+Verified accounts · [Customer guide](https://mcp.nanoreplica.ai/docs/tools) · 24 December 2026
 
 Use your own words. Codex sees only the tools your connection allows. A listed Studio or an estimate alone does not grant permission to create.
 

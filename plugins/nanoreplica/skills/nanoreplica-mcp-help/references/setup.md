@@ -1,12 +1,12 @@
 # Connect Codex to NanoReplica
 
-Private beta · [Customer guide](https://mcp.nanoreplica.ai/docs) · 24 December 2026
+Verified accounts · [Customer guide](https://mcp.nanoreplica.ai/docs) · 24 December 2026
 
 Set up your connection, choose permissions and check your account before sharing an image.
 
-## 1. Accept your invitation
+## 1. Verify your account
 
-[Sign in to NanoReplica](https://nanoreplica.ai/login) with your invited, verified account. Open [MCP settings](https://mcp.nanoreplica.ai/access) and choose **Accept invitation** within seven days of issue. If it’s missing, check the account with whoever invited you.
+[Sign in to NanoReplica](https://nanoreplica.ai/login) with your own registered account and verify your email. No invitation or paid plan is required. Open [MCP settings](https://mcp.nanoreplica.ai/access) to review your limits. If prompted, choose **Set up MCP settings**. This does not authorize an assistant.
 
 Each person signs in and approves access separately. Use separate browser profiles on a shared computer.
 
@@ -33,4 +33,4 @@ Choose 10 minutes for a short session. Optional renewal keeps the same permissio
 
 > “Check which NanoReplica account is connected and list what I can do with my current permissions. Don’t retrieve images or prepare anything.”
 
-Codex is the supported client for this private beta. Other AI assistants need separate compatibility checks. Never share passwords, login codes, tokens or private review links in a chat.
+These commands are for direct Codex setup. If your workspace offers the NanoReplica plugin, use its Connect option instead. Directory availability depends on publication and workspace settings. Never share passwords, login codes, tokens or private review links in a chat.

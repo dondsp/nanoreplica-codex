@@ -1,6 +1,6 @@
 # Review, save and disconnect
 
-Private beta · [Customer guide](https://mcp.nanoreplica.ai/docs/help) · 24 December 2026
+Verified accounts · [Customer guide](https://mcp.nanoreplica.ai/docs/help) · 24 December 2026
 
 Review each paid job in your own browser. These checks help you stay in control from the first draft to the final download.
 
@@ -30,6 +30,6 @@ Check [credit limits](https://mcp.nanoreplica.ai/docs/credits), open jobs and bi
 
 Ask Codex for the original job’s status or reopen its review page. Don’t submit a second job while the first outcome is unclear. Never send credentials or private links to support.
 
-## Disconnect Codex
+## Disconnect all MCP clients
 
-Open [Connected apps](https://mcp.nanoreplica.ai/connections) and choose **Disconnect Codex**. This revokes all Codex connections for your account, pending drafts and unused downloads. Already submitted jobs may finish. Downloads and previews already shared may remain with recipients. Closing Studio alone leaves access in place.
+Open [Connected apps](https://mcp.nanoreplica.ai/connections) and choose **Disconnect all MCP clients**. This revokes all MCP connections for your account, pending drafts and unused downloads. Already submitted jobs may finish. Downloads and previews already shared may remain with recipients. Closing Studio alone leaves access in place.

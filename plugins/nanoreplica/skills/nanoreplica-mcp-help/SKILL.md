@@ -9,13 +9,13 @@ Answer the question first in the person's language. Read the relevant chapters b
 
 | Question | Read |
 | --- | --- |
-| Invitations, sign-in, permissions, supported client, URL, installation or connection duration | [Getting started](references/setup.md) |
+| Eligibility, sign-in, permissions, supported client, URL, installation or connection duration | [Getting started](references/setup.md) |
 | Studio choice, examples, source requirements, audio, formats or duration | [Studios](references/studios.md) |
 | Which tool does what, missing tools, publication or approval | [Tool directory](references/tools.md) and [Troubleshooting](references/help.md) |
 | Prices, effective limits, available credit, pausing spend or affordability | [Credits and limits](references/credits.md) |
 | Review, cancel, download, missing results, rate limits, expired links or disconnect | [Review and troubleshooting](references/help.md) |
 
-Use these MCP chapters for Codex questions even if general Studio material describes more features. If the context is ambiguous, briefly distinguish both experiences. Motion generation is paused in MCP. The guides are public, while account access still requires an invitation and separate consent. The help plugin alone does not connect an account.
+Use these MCP chapters for Codex questions even if general Studio material describes more features. If the context is ambiguous, briefly distinguish both experiences. Motion generation is paused in MCP. Anyone can read the guides. All registered users with verified email can connect their own active accounts without an invitation, including free accounts. A revoked account cannot reconnect until access is restored. Each connection needs separate OAuth consent. Directory availability is separate from server eligibility. Never assume a listing is published or an account is connected. The help plugin alone does not connect an account.
 
 ## When to look up live information
 

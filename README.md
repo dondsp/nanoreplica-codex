@@ -6,7 +6,7 @@ Ask Codex how to choose a NanoReplica Studio, check the cost of a clip, or recov
 
 If your account offers plugin uploads, you can import a personal copy.
 
-1. Download [NanoReplica-1.0.1.zip](https://github.com/dondsp/nanoreplica-codex/releases/download/v1.0.1/NanoReplica-1.0.1.zip). Keep the ZIP intact.
+1. Download [NanoReplica-1.1.0.zip](https://github.com/dondsp/nanoreplica-codex/releases/download/v1.1.0/NanoReplica-1.1.0.zip). Keep the ZIP intact.
 2. Open [Plugins](https://chatgpt.com/plugins) and choose **Add → Upload plugin archive**.
 3. Choose the downloaded ZIP and select **Add plugin**. You can skip the custom MCP server option.
 4. Open **NanoReplica** and choose **Connect**. Under **Settings**, check that **Use NanoReplica MCP Help** is on. Choose **Try in chat** to ask a question.
@@ -18,7 +18,7 @@ This creates a copy for your account. Share this installation page with others. 
 Use a recent Codex CLI with plugin support. Add the marketplace and install the help plugin.
 
 ```sh
-codex plugin marketplace add dondsp/nanoreplica-codex --ref v1.0.1
+codex plugin marketplace add dondsp/nanoreplica-codex --ref v1.1.0
 codex plugin add nanoreplica@nanoreplica-help
 codex plugin list --marketplace nanoreplica-help
 ```
@@ -34,7 +34,7 @@ Open a new conversation and select **NanoReplica MCP Help**. If your workspace r
 
 ## What you can access
 
-The plugin only adds a help skill. Installation grants no access to your NanoReplica account, images, wallet or spending permissions. The [MCP private beta](https://mcp.nanoreplica.ai/docs) requires a separate invitation and authorization. You choose the permissions and approve each paid job in NanoReplica. Keep credentials, sign-in codes and private review links out of chat and public issues.
+The plugin only adds a help skill. Installation grants no access to your NanoReplica account, images, wallet or spending permissions. All registered users with an active account and verified email can [connect to NanoReplica MCP](https://mcp.nanoreplica.ai/docs) separately. You choose the permissions and approve each paid job in NanoReplica. Keep credentials, sign-in codes and private review links out of chat and public issues.
 
 ## Read the guides
 

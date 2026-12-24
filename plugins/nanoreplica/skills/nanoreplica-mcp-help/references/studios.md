@@ -1,6 +1,6 @@
 # Choose a Studio
 
-Private beta · [Customer guide](https://mcp.nanoreplica.ai/docs/studios) · 24 December 2026
+Verified accounts · [Customer guide](https://mcp.nanoreplica.ai/docs/studios) · 24 December 2026
 
 Start with an eligible image from your own NanoReplica History. Ask for titles and dates first. Only request a preview if you want it in chat.
 

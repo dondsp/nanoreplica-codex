@@ -1,6 +1,6 @@
 # Plan your credit spend
 
-Private beta · [Customer guide](https://mcp.nanoreplica.ai/docs/credits) · 24 December 2026
+Verified accounts · [Customer guide](https://mcp.nanoreplica.ai/docs/credits) · 24 December 2026
 
 Searching, estimating and preparing a draft use no NanoReplica generation credits. Review the current price in NanoReplica before you approve.
 
@@ -10,7 +10,7 @@ Searching, estimating and preparing a draft use no NanoReplica generation credit
 
 With credit access, Codex can compare an estimate with your wallet, per-job limit and remaining rolling allowance. All three must cover the cost. Your account may have lower limits.
 
-**Private beta limits in credits**
+**MCP limits in credits**
 
 | Limit | Starting | Maximum |
 | --- | --- | --- |
